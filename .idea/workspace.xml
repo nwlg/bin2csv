@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="Bin2csv:jar" />
+    </artifacts-to-build>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4096113b-60a6-4a97-a39f-2e7ba8be1fec" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ProjectId" id="1q3n4xWEwtPlDfeoSm1LXCVLWc9" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="project.structure.last.edited" value="Artifacts" />
+    <property name="project.structure.proportion" value="0.0" />
+    <property name="project.structure.side.proportion" value="0.0" />
+  </component>
+  <component name="RunManager">
+    <configuration name="Bin2csv" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Bin2csv" />
+      <module name="Bin2csv" />
+      <option name="PROGRAM_PARAMETERS" value="$USER_HOME$/GAMES/MSX/dev/MUTANTS/FER/PARA_MANUEL/MAPAS_ORIGINALES/stage1.map $USER_HOME$/GAMES/MSX/dev/MUTANTS/FER/PARA_MANUEL/MAPAS_ORIGINALES/stage1.csv 1" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Bin2csv" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4096113b-60a6-4a97-a39f-2e7ba8be1fec" name="Default Changelist" comment="" />
+      <created>1616316953616</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1616316953616</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="830" y="184" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1616318403077">
+      <screen x="0" y="0" width="3840" height="1080" />
+    </state>
+    <state x="830" y="184" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.3840.1080@0.0.3840.1080" timestamp="1616318403077" />
+    <state x="895" y="351" width="527" height="419" key="#com.intellij.ide.util.TreeClassChooserDialog" timestamp="1616317085941">
+      <screen x="0" y="0" width="3840" height="1080" />
+    </state>
+    <state x="895" y="351" width="527" height="419" key="#com.intellij.ide.util.TreeClassChooserDialog/0.0.3840.1080@0.0.3840.1080" timestamp="1616317085941" />
+    <state width="1739" height="127" key="GridCell.Tab.0.bottom" timestamp="1616318954801">
+      <screen x="0" y="0" width="3840" height="1080" />
+    </state>
+    <state width="1739" height="127" key="GridCell.Tab.0.bottom/0.0.3840.1080@0.0.3840.1080" timestamp="1616318954801" />
+    <state width="1739" height="127" key="GridCell.Tab.0.center" timestamp="1616318954801">
+      <screen x="0" y="0" width="3840" height="1080" />
+    </state>
+    <state width="1739" height="127" key="GridCell.Tab.0.center/0.0.3840.1080@0.0.3840.1080" timestamp="1616318954801" />
+    <state width="1739" height="127" key="GridCell.Tab.0.left" timestamp="1616318954801">
+      <screen x="0" y="0" width="3840" height="1080" />
+    </state>
+    <state width="1739" height="127" key="GridCell.Tab.0.left/0.0.3840.1080@0.0.3840.1080" timestamp="1616318954801" />
+    <state width="1739" height="127" key="GridCell.Tab.0.right" timestamp="1616318954801">
+      <screen x="0" y="0" width="3840" height="1080" />
+    </state>
+    <state width="1739" height="127" key="GridCell.Tab.0.right/0.0.3840.1080@0.0.3840.1080" timestamp="1616318954801" />
+    <state width="1739" height="219" key="GridCell.Tab.1.bottom" timestamp="1616318207468">
+      <screen x="0" y="0" width="3840" height="1080" />
+    </state>
+    <state width="1739" height="219" key="GridCell.Tab.1.bottom/0.0.3840.1080@0.0.3840.1080" timestamp="1616318207468" />
+    <state width="1739" height="219" key="GridCell.Tab.1.center" timestamp="1616318207468">
+      <screen x="0" y="0" width="3840" height="1080" />
+    </state>
+    <state width="1739" height="219" key="GridCell.Tab.1.center/0.0.3840.1080@0.0.3840.1080" timestamp="1616318207468" />
+    <state width="1739" height="219" key="GridCell.Tab.1.left" timestamp="1616318207468">
+      <screen x="0" y="0" width="3840" height="1080" />
+    </state>
+    <state width="1739" height="219" key="GridCell.Tab.1.left/0.0.3840.1080@0.0.3840.1080" timestamp="1616318207468" />
+    <state width="1739" height="219" key="GridCell.Tab.1.right" timestamp="1616318207468">
+      <screen x="0" y="0" width="3840" height="1080" />
+    </state>
+    <state width="1739" height="219" key="GridCell.Tab.1.right/0.0.3840.1080@0.0.3840.1080" timestamp="1616318207468" />
+    <state x="855" y="104" width="1026" height="838" key="SettingsEditor" timestamp="1616317125026">
+      <screen x="0" y="0" width="3840" height="1080" />
+    </state>
+    <state x="855" y="104" width="1026" height="838" key="SettingsEditor/0.0.3840.1080@0.0.3840.1080" timestamp="1616317125026" />
+    <state x="1055" y="354" key="com.intellij.ide.util.TipDialog" timestamp="1616940163793">
+      <screen x="0" y="0" width="3840" height="1080" />
+    </state>
+    <state x="1055" y="354" key="com.intellij.ide.util.TipDialog/0.0.3840.1080@0.0.3840.1080" timestamp="1616940163793" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Bin2csv.java</url>
+          <line>30</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Bin2csv:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Bin2csv_jar</output-path>
+    <root id="archive" name="Bin2csv.jar">
+      <element id="module-output" name="Bin2csv" />
+    </root>
+  </artifact>
+</component>
